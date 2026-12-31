@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lucky Envelope 2027",
+      "hasCanvas": false,
+      "bodyTextLen": 220,
+      "bodyTextHash": "8bfcaa3bf9fd37bdd361e480042b6d589b817d310a04ea5569fb9186f41e77e2",
+      "bodyTextPrefix": "HAPPY NEW YEAR 2027 Your good-luck charm A golden envelope, seal",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lucky Envelope 2027",
+      "hasCanvas": false,
+      "bodyTextLen": 220,
+      "bodyTextHash": "8bfcaa3bf9fd37bdd361e480042b6d589b817d310a04ea5569fb9186f41e77e2",
+      "bodyTextPrefix": "HAPPY NEW YEAR 2027 Your good-luck charm A golden envelope, seal",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
